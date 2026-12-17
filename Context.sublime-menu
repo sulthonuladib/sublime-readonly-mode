@@ -1,0 +1,4 @@
+[
+	{ "caption": "-" },
+	{ "caption": "Read-Only Mode", "command": "readonly_mode_toggle", "checkbox": true }
+]

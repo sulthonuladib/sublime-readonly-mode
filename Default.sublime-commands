@@ -1,0 +1,23 @@
+[
+	{ "caption": "Read-Only Mode: Toggle", "command": "readonly_mode_toggle" },
+	{ "caption": "Read-Only Mode: Enable", "command": "readonly_mode_enable" },
+	{ "caption": "Read-Only Mode: Disable", "command": "readonly_mode_disable" },
+	{ "caption": "Read-Only Mode: Toggle All Files", "command": "readonly_mode_toggle_global" },
+	{
+		"caption": "Preferences: Read-Only Mode Settings",
+		"command": "edit_settings",
+		"args": {
+			"base_file": "${packages}/ReadOnlyMode/ReadOnlyMode.sublime-settings",
+			"default": "// Settings in here override the defaults\n{\n\t$0\n}\n"
+		}
+	},
+	{
+		"caption": "Preferences: Read-Only Mode Key Bindings",
+		"command": "edit_settings",
+		"args": {
+			"base_file": "${packages}/ReadOnlyMode/Default.sublime-keymap",
+			"user_file": "${packages}/User/Default (${platform}).sublime-keymap",
+			"default": "[\n\t$0\n]\n"
+		}
+	}
+]

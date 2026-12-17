@@ -1,0 +1,63 @@
+{
+	// Text shown in the status bar while a view is read-only.
+	"status_text": "READ-ONLY",
+	"show_status": true,
+
+	// Show a status-bar hint when you try to type into a locked view.
+	"show_edit_hint": true,
+
+	// less/vim-style navigation keys while a view is read-only:
+	//   j / k          scroll one line down / up
+	//   d / u          half page down / up
+	//   space / f      page down        shift+space / b   page up
+	//   g g / G        top / bottom of file
+	//   z z            center the caret line
+	//   /              find               n / N   next / previous match
+	//   m              toggle bookmark    ' / "   next / previous bookmark
+	//   i              leave read-only mode
+	"reading_keys": true,
+
+	// When scrolling with the reading keys, keep the caret on screen.
+	"caret_follows_scroll": true,
+	"animate_page_scroll": true,
+
+	// View settings applied while a view is read-only and restored afterwards.
+	// Any view setting works, e.g. "word_wrap", "font_size", "gutter",
+	// "line_numbers", "draw_white_space", "caret_style", "line_padding_top".
+	"reading_view_settings": {
+		"line_padding_top": 1,
+		"line_padding_bottom": 1,
+		"highlight_line": true,
+		// "word_wrap": true,
+		// "gutter": false,
+		// "font_size": 12,
+	},
+
+	// Open files matching these globs read-only. Matched against the full
+	// path with forward slashes; "*" also matches "/".
+	"auto_readonly_patterns": [
+		"*/node_modules/*",
+		"*/site-packages/*",
+		"*/dist-packages/*",
+		"*/.git/*",
+		"*/.cargo/registry/*",
+		"*/go/pkg/mod/*",
+		"*/.rustup/*",
+		"/usr/*",
+		"*.lock",
+		"*-lock.json",
+		"*-lock.yaml",
+		"*.min.js",
+		"*.min.css",
+	],
+
+	// Open files read-only when you don't have write permission.
+	"auto_readonly_unwritable": true,
+
+	// Open files outside the window's project folders read-only.
+	"auto_readonly_outside_project": false,
+
+	// Open every file read-only. "Read-Only Mode: Toggle All Files" flips this.
+	// New, unsaved tabs stay editable.
+	"readonly_all": false,
+}

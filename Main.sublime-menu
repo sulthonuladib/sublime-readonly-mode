@@ -1,0 +1,44 @@
+[
+	{
+		"id": "view",
+		"children": [
+			{ "caption": "-" },
+			{ "caption": "Read-Only Mode", "command": "readonly_mode_toggle", "checkbox": true },
+			{ "caption": "Read-Only Mode (All Files)", "command": "readonly_mode_toggle_global", "checkbox": true }
+		]
+	},
+	{
+		"id": "preferences",
+		"children": [
+			{
+				"caption": "Package Settings",
+				"mnemonic": "P",
+				"id": "package-settings",
+				"children": [
+					{
+						"caption": "ReadOnlyMode",
+						"children": [
+							{
+								"caption": "Settings",
+								"command": "edit_settings",
+								"args": {
+									"base_file": "${packages}/ReadOnlyMode/ReadOnlyMode.sublime-settings",
+									"default": "// Settings in here override the defaults\n{\n\t$0\n}\n"
+								}
+							},
+							{
+								"caption": "Key Bindings",
+								"command": "edit_settings",
+								"args": {
+									"base_file": "${packages}/ReadOnlyMode/Default.sublime-keymap",
+									"user_file": "${packages}/User/Default (${platform}).sublime-keymap",
+									"default": "[\n\t$0\n]\n"
+								}
+							}
+						]
+					}
+				]
+			}
+		]
+	}
+]
